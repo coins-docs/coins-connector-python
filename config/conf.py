@@ -10,24 +10,13 @@ class Config(object):  # default config
         return self.__getattribute__(key)
 
 
-# class account1Config(Config):
-#     rest_url = 'https://api.pro.coins.ph'
-#     stream_url = "wss://wsapi.pro.coins.ph"
-#     invoice_key = ''
-#     invoice_secret = ''
-#     api_key = ''
-#     secret = ''
-
-
-
 class account1Config(Config):
-    rest_url = 'https://api.9001.pl-qa.coinsxyz.me'
-    stream_url = 'wss://ws.9001.pl-qa.coinsxyz.me'
-    invoice_key = 'REDACTED'
-    invoice_secret = 'REDACTED'
-    api_key = 'REDACTED'
-    secret = 'REDACTED'
-
+    rest_url = 'https://api.pro.coins.ph'
+    stream_url = "wss://wsapi.pro.coins.ph"
+    invoice_key = ''
+    invoice_secret = ''
+    api_key = ''
+    secret = ''
 
 
 
