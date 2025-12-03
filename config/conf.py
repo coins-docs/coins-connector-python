@@ -10,39 +10,33 @@ class Config(object):  # default config
         return self.__getattribute__(key)
 
 
+# class account1Config(Config):
+#     rest_url = 'https://api.pro.coins.ph'
+#     stream_url = "wss://wsapi.pro.coins.ph"
+#     invoice_key = ''
+#     invoice_secret = ''
+#     api_key = ''
+#     secret = ''
+
+
+
 class account1Config(Config):
-    rest_url = 'https://api.pro.coins.ph'
-    stream_url = "wss://wsapi.pro.coins.ph"
-    invoice_key = ''
-    invoice_secret = ''
-    api_key = ''
-    secret = ''
-
-
-
-class account2Config(Config):
-    rest_url = 'https://api.pro.coins.ph'
-    stream_url = "wss://wsapi.pro.coins.ph"
-    invoice_key = ''
-    invoice_secret = ''
-    api_key = ''
-    secret = ''
+    rest_url = 'https://api.9001.pl-qa.coinsxyz.me'
+    stream_url = 'wss://ws.9001.pl-qa.coinsxyz.me'
+    invoice_key = 'REDACTED'
+    invoice_secret = 'REDACTED'
+    api_key = 'REDACTED'
+    secret = 'REDACTED'
 
 
 
 
-mapping = {
-                'user': account1Config,
-                'sub': account2Config
-            }
+mapping = {'user': account1Config}
 
 
 APP_ENV = os.environ.get('APP_ENV', 'user').lower()
 cf = mapping[APP_ENV]()
 
-
-APP_ENV2 = os.environ.get('APP_ENV2', 'sub').lower()
-cf2 = mapping[APP_ENV2]()
 
 
 
